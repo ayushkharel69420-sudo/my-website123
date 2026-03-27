@@ -1,0 +1,41 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Search Engine</title>
+<style>
+    body {
+        font-family: Arial;
+        text-align: center;
+        margin-top: 100px;
+    }
+    input {
+        width: 400px;
+        padding: 10px;
+        font-size: 16px;
+    }
+    button {
+        padding: 10px 20px;
+        margin-top: 10px;
+    }
+</style>
+</head>
+<body>
+
+<h1>My Search</h1>
+
+<input type="text" id="searchBox" placeholder="Search...">
+<br>
+<button onclick="search()">Search</button>
+
+<script>
+function search() {
+    let query = document.getElementById("searchBox").value;
+    window.location.href = "https://duckduckgo.com/?q=" + encodeURIComponent(query);
+}
+</script>
+
+</body>
+</html>
